@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from airflow.sdk import dag, task
+from airflow.decorators import dag, task
 from pendulum import datetime
 
 from include.scripts.extract import extract_jobs

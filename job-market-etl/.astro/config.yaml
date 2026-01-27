@@ -1,2 +1,6 @@
 project:
     name: job-market-etl
+postgres:
+    port: 5433
+webserver:
+    port: 8081

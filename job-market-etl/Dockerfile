@@ -1,1 +1,1 @@
-FROM astrocrpublic.azurecr.io/runtime:3.1-11
+FROM quay.io/astronomer/astro-runtime:12.4.0
